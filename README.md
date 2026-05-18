@@ -1,16 +1,15 @@
-## Hi there 👋
+# Olá, Sou Isadora Oliveira 👋
 
-<!--
-**isaoliveira49/isaoliveira49** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Analista de Dados Pl | BI | SQL | Power BI | Automação
 
-Here are some ideas to get you started:
+* 👩‍💻 Atuo como Analista de Dados Plena, desenvolvendo soluções analíticas, automações e indicadores estratégicos.
+* 📊 Experiência com Power BI, SQL, Excel, Python e modelagem de dados.
+* ⚙️ Desenvolvimento de automações com Python, Selenium e tratamento de dados.
+* 🔍 Criação de dashboards, ETL, Power Query e análises para tomada de decisão.
+* 🗄️ Atuação com bancos de dados SQL Server, PostgreSQL e MySQL.
+* 📈 Vivência com indicadores, qualidade de dados e otimização de processos.
+* 📝 Sempre estudando e evoluindo em Business Intelligence, Engenharia e Análise de Dados.
+* ⚡ Um fato sobre mim: apaixonada por tecnologia, dados e resolução de problemas.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+# Linguagens e ferramentas:
+
